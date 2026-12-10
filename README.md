@@ -18,7 +18,7 @@
 
 # Блок-схема
 
-<img src="flowchart.png" alt="Блок-схема" />
+<img width="1550" height="12280" alt="gost-flowchart (2)" src="https://github.com/user-attachments/assets/ecb1b7d6-0b6c-451d-9167-a6910377cacc" />
 
 # Код
 
